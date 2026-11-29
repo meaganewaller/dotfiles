@@ -114,7 +114,7 @@
       "src": "https://github.com/rose-pine/neovim"
     },
     "schemastore.nvim": {
-      "rev": "6ad680dc81c58ae141c4e7533164ca54d65db2a0",
+      "rev": "b3025386000bbaacb3d63565011f33e726084116",
       "src": "https://github.com/b0o/schemastore.nvim"
     },
     "smart-splits.nvim": {
