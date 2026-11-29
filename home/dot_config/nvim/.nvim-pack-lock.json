@@ -34,7 +34,7 @@
       "src": "https://github.com/xero/evangelion.nvim"
     },
     "evergarden": {
-      "rev": "c8e5e7e67a36694e5d917b7065b26b59b8cb489f",
+      "rev": "414f209dbaa936a7e4d2b3a7bb6f31668d9a6488",
       "src": "https://github.com/everviolet/nvim"
     },
     "fileline.nvim": {
