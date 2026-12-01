@@ -102,7 +102,7 @@
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "onedark.nvim": {
-      "rev": "df4792accde9db0043121f32628bcf8e645d9aea",
+      "rev": "fb4483e4365938bbe4be5d1538cbbe9b7fd18409",
       "src": "https://github.com/navarasu/onedark.nvim"
     },
     "persistence.nvim": {
