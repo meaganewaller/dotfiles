@@ -26,7 +26,7 @@
       "src": "https://github.com/nvim-zh/colorful-winsep.nvim"
     },
     "copilot.lua": {
-      "rev": "3ff6dea04cb514b4031430c5c7c9ab17c6f89e17",
+      "rev": "6b47f917629df67daaf8219248f93df942a5657c",
       "src": "https://github.com/zbirenbaum/copilot.lua"
     },
     "evangelion.nvim": {
