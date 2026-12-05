@@ -126,7 +126,7 @@
       "src": "https://github.com/sQVe/sort.nvim"
     },
     "stickybuf.nvim": {
-      "rev": "9e00edfd94baef4a78b4248ae8309a2d4943f118",
+      "rev": "a788fdc918e3946a6c731b424530c3f6ab54f512",
       "src": "https://github.com/stevearc/stickybuf.nvim"
     },
     "tokyonight.nvim": {
