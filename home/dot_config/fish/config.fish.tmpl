@@ -21,7 +21,6 @@ end
 if command -q mise
     set -gx MISE_NOT_FOUND_AUTO_INSTALL false
     set -gx MISE_RUBY_VERBOSE_INSTALL true
-    set -gx MISE_NODE_COREPACK true
     mise activate fish | source
 end
 

@@ -85,10 +85,12 @@ go      = "1"
 python  = ["3.14"]
 ruby    = "3"
 fnox    = "latest"
-pnpm    = "latest"
 
 # Package Manager
-"aqua:pnpm/pnpm"    = "12.25.1"     # Fast, disk space efficient package manager
+# Held at 12.24.0: 12.25.1's attestation is signed by GitHub's release identity,
+# not pnpm's release.yml workflow that aqua expects, so mise refuses to install
+# it and pnpm falls through to corepack's copy.
+"aqua:pnpm/pnpm"    = "12.24.0"     # Fast, disk space efficient package manager
 "aqua:astral-sh/uv" = "latest" # Python package and project manager, written in Rust
 
 # CLI tools
@@ -208,7 +210,6 @@ pnpm    = "latest"
 ## Security
 "aqua:FiloSottile/age"           = "latest" # Simple encrypt / decrypt tool
 "github:betterleaks/betterleaks" = "latest" # A Better Secrets Scanner built for configurability and speed
-"github:jdx/fnox"                = "latest" # encrypted/remote secret manager
 "github:AikidoSec/safe-chain"    = "latest" # Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry
 
 ## Utility
