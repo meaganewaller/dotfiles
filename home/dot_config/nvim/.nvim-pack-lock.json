@@ -118,7 +118,7 @@
       "src": "https://github.com/b0o/schemastore.nvim"
     },
     "smart-splits.nvim": {
-      "rev": "c4c8fdbea6307e9a819033241e5ade32a6592ba1",
+      "rev": "12e3fed9727567309770ff81083a380ad73912ec",
       "src": "https://github.com/mrjones2014/smart-splits.nvim"
     },
     "sort.nvim": {
