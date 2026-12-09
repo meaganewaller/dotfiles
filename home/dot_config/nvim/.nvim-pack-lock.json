@@ -142,7 +142,7 @@
       "src": "https://github.com/danilo-augusto/vim-afterglow"
     },
     "vim-test": {
-      "rev": "7cedbe013261eafb3cbb0c80a3bede1b27e7311e",
+      "rev": "e50d4cd1c01b0fb8e946690a1df9658446dba3db",
       "src": "https://github.com/vim-test/vim-test"
     },
     "which-key.nvim": {
