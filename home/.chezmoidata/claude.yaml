@@ -52,6 +52,9 @@ claudeData:
       CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS: "1"
       CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS: "10"
       CLAUDE_CODE_MAX_SUBAGENTS_PER_SESSION: "60"
+      # career-evidence plugin: lets its never_read hook find career.yml
+      # from any working directory.
+      CAREER_EVIDENCE_REPO: "/Users/meagan.waller/src/github.com/meaganewaller/promotion-evidence"
 
     # PreToolUse/PostToolUse/Notification/... entries. See claudeData.personal.hooks
     # below for the schema.
