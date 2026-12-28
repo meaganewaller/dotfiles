@@ -14,19 +14,19 @@
       "src": "https://github.com/kwkarlwang/bufresize.nvim"
     },
     "catppuccin": {
-      "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+      "rev": "0fc09c2756ba025daca0ade5134665cadd78c5c9",
       "src": "https://github.com/catppuccin/nvim"
     },
     "citruszest.nvim": {
-      "rev": "e6fed9ec3d0ac190b1387379c138ba5e23a1f4f9",
+      "rev": "c8c0017d1b2efa4b891af28995bae8d58c87528a",
       "src": "https://github.com/zootedb0t/citruszest.nvim"
     },
     "colorful-winsep.nvim": {
-      "rev": "6134b5cd4a38990c7b720adc90973ed32f726179",
+      "rev": "7a8664fb8e91bd3435b3128c18dc814b3ddb11f5",
       "src": "https://github.com/nvim-zh/colorful-winsep.nvim"
     },
     "copilot.lua": {
-      "rev": "20ffcd5f1c902ad4efddfbe694f4261607fa6dcb",
+      "rev": "7eb62241188f9145a7e39fe8d1624c8c68c5bcda",
       "src": "https://github.com/zbirenbaum/copilot.lua"
     },
     "evangelion.nvim": {
@@ -34,7 +34,7 @@
       "src": "https://github.com/xero/evangelion.nvim"
     },
     "evergarden": {
-      "rev": "c8e5e7e67a36694e5d917b7065b26b59b8cb489f",
+      "rev": "5f489fa82c8c5504f707236787709be8d99b8b2f",
       "src": "https://github.com/everviolet/nvim"
     },
     "fileline.nvim": {
@@ -46,7 +46,7 @@
       "src": "https://github.com/folke/flash.nvim"
     },
     "fzf-lua": {
-      "rev": "07fce8ac8dffba4e11f1cbe5490d730a2cc5ec7a",
+      "rev": "eabc3960f3b6748f4d799ab7d5774538b5150f4c",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
     "git-conflict.nvim": {
@@ -54,11 +54,11 @@
       "src": "https://github.com/akinsho/git-conflict.nvim"
     },
     "gitsigns.nvim": {
-      "rev": "4bcd99167c265f135886b282baad77afe06206b2",
+      "rev": "af9d944f1975414b5642cc189fb80af65f04d547",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "gruvbox.nvim": {
-      "rev": "154eb5ff5b96d0641307113fa385eaf0d36d9796",
+      "rev": "48262cda6a8a921b159c8ec3e21b48ccd870b7b2",
       "src": "https://github.com/ellisonleao/gruvbox.nvim"
     },
     "kanagawa.nvim": {
@@ -86,7 +86,7 @@
       "src": "https://github.com/EdenEast/nightfox.nvim"
     },
     "nvim-treesitter": {
-      "rev": "0195cd62fa89950f34c0e0d648ea7897ab85d4d3",
+      "rev": "8ba77e79d8d734ac2184bfee0aaff397d3eb7f49",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-endwise": {
@@ -94,15 +94,15 @@
       "src": "https://github.com/RRethy/nvim-treesitter-endwise"
     },
     "nvim-web-devicons": {
-      "rev": "ec309a0eaff6ea967e58c275996155ab5c16938d",
+      "rev": "567ab1b3bf6c4ee39ed80e3ef0bf2514df0923f3",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "oil.nvim": {
-      "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
+      "rev": "4111fbea7a68b1f64527f3e531f78be895b286ee",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "onedark.nvim": {
-      "rev": "df4792accde9db0043121f32628bcf8e645d9aea",
+      "rev": "b011f0eb58f2ffb2d84dc10017e28f3adf6db5a3",
       "src": "https://github.com/navarasu/onedark.nvim"
     },
     "persistence.nvim": {
@@ -114,23 +114,23 @@
       "src": "https://github.com/rose-pine/neovim"
     },
     "schemastore.nvim": {
-      "rev": "cc6302a0957806dfc0f2687f1f35ee9652686101",
+      "rev": "c0d0c784f2be152608edd9ce14d0a5142f0f2891",
       "src": "https://github.com/b0o/schemastore.nvim"
     },
     "smart-splits.nvim": {
-      "rev": "6a03b298635205802ee1d390826f02414a13290d",
+      "rev": "f619cc883a24da346cfb4a2cbed0f734991db5df",
       "src": "https://github.com/mrjones2014/smart-splits.nvim"
     },
     "sort.nvim": {
-      "rev": "fa6318fc6676294bff0fd56ae8e8f9552be1ac7e",
+      "rev": "125346462ee0e54a252f0e65e865f929a92cc4e9",
       "src": "https://github.com/sQVe/sort.nvim"
     },
     "stickybuf.nvim": {
-      "rev": "9e00edfd94baef4a78b4248ae8309a2d4943f118",
+      "rev": "a788fdc918e3946a6c731b424530c3f6ab54f512",
       "src": "https://github.com/stevearc/stickybuf.nvim"
     },
     "tokyonight.nvim": {
-      "rev": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+      "rev": "590951094a8f0b422b17c45788500fd719de86aa",
       "src": "https://github.com/folke/tokyonight.nvim"
     },
     "vague.nvim": {
@@ -142,7 +142,7 @@
       "src": "https://github.com/danilo-augusto/vim-afterglow"
     },
     "vim-test": {
-      "rev": "7a5f7e1848b573de556adffe718097933d827d32",
+      "rev": "5228f530e4dbc65e85c218d52010fa6d318ab8be",
       "src": "https://github.com/vim-test/vim-test"
     },
     "which-key.nvim": {

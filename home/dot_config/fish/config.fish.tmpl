@@ -21,7 +21,6 @@ end
 if command -q mise
     set -gx MISE_NOT_FOUND_AUTO_INSTALL false
     set -gx MISE_RUBY_VERBOSE_INSTALL true
-    set -gx MISE_NODE_COREPACK true
     mise activate fish | source
 end
 
@@ -38,3 +37,9 @@ if status is-interactive
 end
 
 set -gx GIT_MERGE_AUTOEDIT no
+{{- if eq .chezmoi.os "darwin" }}
+
+# OrbStack's command-line tools and integration. Kept here because its
+# installer appends this only once, and chezmoi apply would otherwise revert it.
+source ~/.orbstack/shell/init2.fish 2>/dev/null || :
+{{- end }}

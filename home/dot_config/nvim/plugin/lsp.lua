@@ -26,6 +26,18 @@ local servers = {
     cmd = { "typescript-language-server", "--stdio" },
     filetypes = { "javascript", "javascriptreact", "javascript.jsx", "typescript", "typescriptreact", "typescript.tsx" },
     root_markers = { "package.json", "tsconfig.json", "jsconfig.json", ".git" },
+    -- typescript is a peer dependency the server doesn't bundle. A workspace's
+    -- own node_modules/typescript still wins; fallbackPath covers everything else.
+    before_init = function(params)
+      local res = vim.system({ "mise", "where", "npm:typescript" }, { text = true }):wait()
+      if res.code ~= 0 then
+        return
+      end
+      local lib = vim.trim(res.stdout) .. "/lib/node_modules/typescript/lib"
+      params.initializationOptions = vim.tbl_deep_extend("force", params.initializationOptions or {}, {
+        tsserver = { fallbackPath = lib },
+      })
+    end,
   },
   gopls = {
     cmd = { "gopls" },

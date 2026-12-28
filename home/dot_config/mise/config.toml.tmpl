@@ -49,7 +49,9 @@ trusted_config_paths = ["~/src/github.com/meaganewaller"]
 experimental = true
 lockfile = true
 pin = true
-env_file = ".env" # load env varsr from a dotenv file, see `MISE_ENV_FILE`
+# No global env_file: it loads every directory's .env (and its parents') with
+# no trust check, so any clone's secrets or PATH/LD_* overrides would land in
+# the shell. A project opts in from its own mise.toml: [env] _.file = ".env".
 disable_backends = ["asdf", "vfox", "dotnet"]
 disable_tools = ["java"]
 
@@ -83,10 +85,12 @@ go      = "1"
 python  = ["3.14"]
 ruby    = "3"
 fnox    = "latest"
-pnpm    = "latest"
 
 # Package Manager
-"aqua:pnpm/pnpm"    = "12.17.0"     # Fast, disk space efficient package manager
+# Held at 12.24.0: 12.25.1's attestation is signed by GitHub's release identity,
+# not pnpm's release.yml workflow that aqua expects, so mise refuses to install
+# it and pnpm falls through to corepack's copy.
+"aqua:pnpm/pnpm"    = "12.31.0"     # Fast, disk space efficient package manager
 "aqua:astral-sh/uv" = "latest" # Python package and project manager, written in Rust
 
 # CLI tools
@@ -128,7 +132,7 @@ pnpm    = "latest"
 # repository that pins none of its own, against ~/.config/hk/config.pkl, which
 # amends one exact hk schema. Renovate moves this, both schemas and the dotfiles
 # repo's own pin together (groupName 'hk'); test/hk-config.bats checks they agree.
-"aqua:jdx/hk"                   = "2.11.0" # git hooks and project lints
+"aqua:jdx/hk"                   = "2.19.0" # git hooks and project lints
 "github:modem-dev/hunk"         = { version = "latest", bin = "hunk" } # Review-first terminal diff viewer for agentic coders
 "github:gitui-org/gitui"        = "latest" # Blazing 💥 fast terminal-ui for git written in rust 🦀
 "github:max-sixty/worktrunk"      = "latest" # Git worktree management, designed for parallel AI agent workflows
@@ -151,6 +155,7 @@ pnpm    = "latest"
 "npm:vscode-json-languageserver"       = "latest" # JSON
 "npm:yaml-language-server"             = "latest" # YAML
 "npm:typescript-language-server"       = "latest" # JavaScript, TypeScript
+"npm:typescript"                       = "7.1.2"  # tsserver fallback for ts_ls; 7.x is the Go port and ships no tsserver
 "npm:@tailwindcss/language-server"     = "latest" # TailWind CSS
 "npm:@herb-tools/language-server"      = "latest" # HTML+ERB (Rails views)
 "gem:ruby-lsp"                         = "0.26"   # Ruby; "latest" resolves to 0.27 betas. Project RuboCop/Rails add-ons load from the Gemfile
@@ -205,7 +210,6 @@ pnpm    = "latest"
 ## Security
 "aqua:FiloSottile/age"           = "latest" # Simple encrypt / decrypt tool
 "github:betterleaks/betterleaks" = "latest" # A Better Secrets Scanner built for configurability and speed
-"github:jdx/fnox"                = "latest" # encrypted/remote secret manager
 "github:AikidoSec/safe-chain"    = "latest" # Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry
 
 ## Utility
