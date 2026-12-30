@@ -150,7 +150,7 @@
       "src": "https://github.com/folke/which-key.nvim"
     },
     "yugen.nvim": {
-      "rev": "cfd97621c2f724443346ae841facaf4e00410e5a",
+      "rev": "7a9b4f31ad63e291f7cf018ce7a5218d4ef02bd5",
       "src": "https://github.com/bettervim/yugen.nvim"
     }
   }
